@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Cybersecurity Hardening: Restrict external scripts/frames to prevent XSS & Clickjacking -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self'; img-src 'self' data:; connect-src 'none'; frame-ancestors 'none'; base-uri 'self'; form-action 'self';" />
+  <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta name="description" content="Musa Garba — Computer Science Graduate, Cybersecurity, Cloud Computing, AI Engineering & Web Development Portfolio." />
+  <title>Musa Garba | Cybersecurity &amp; Cloud Computing Portfolio</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo">&lt;MusaGarba /&gt;</a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#certifications">Certifications</a></li>
+          <li><a href="#experience">Experience &amp; Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button id="themeToggle" class="btn-icon" aria-label="Toggle Light/Dark Mode" title="Switch Theme">☀️</button>
+        <button id="menuToggle" class="btn-icon mobile-only" aria-label="Open Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <div class="container hero-content">
+        <p class="badge">Available for Roles • Abuja / Bauchi / Remote (Nigeria)</p>
+        <h1>Hi, I'm <span class="highlight">Musa Garba</span></h1>
+        <p class="subtitle">
+          BSc Computer Science Graduate (Second Class Upper) — University of Abuja
+        </p>
+        <p class="hero-bio">
+          Computer Science graduate with professional training in <strong>Cybersecurity</strong>, <strong>Cloud Computing</strong>, <strong>AI Engineering</strong>, <strong>Data Analysis</strong>, and <strong>Web Development</strong>. Seeking opportunities as a Junior Cloud Engineer, Cybersecurity Analyst, IT Support Specialist, Data Analyst, or Software Developer to deliver secure, reliable technology solutions.
+        </p>
+        <div class="hero-cta">
+          <a href="#contact" class="btn btn-primary">Contact Me</a>
+          <a href="https://github.com/mgarba" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">GitHub Profile</a>
+          <a href="https://linkedin.com/in/mgarba" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Personal Data & Education -->
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">Profile &amp; Education</h2>
+        <div class="grid-2">
+          <!-- Education Card -->
+          <div class="card">
+            <h3>Education &amp; National Service</h3>
+            <div class="timeline-item">
+              <span class="tag">2019 – 2023</span>
+              <h4>BSc Computer Science — University of Abuja</h4>
+              <p class="muted">Abuja, Nigeria • <strong>Second Class Upper</strong></p>
+              <p class="small-text">
+                <strong>Core Coursework:</strong> Data Structures, Algorithms, Database Systems, Software Engineering, Networking, Operating Systems.
+              </p>
+            </div>
+            <div class="timeline-item">
+              <span class="tag">2024</span>
+              <h4>National Youth Service Corps (NYSC)</h4>
+              <p class="muted">Status: <strong>Completed</strong> — Ekiti Orientation Camp</p>
+            </div>
+          </div>
+
+          <!-- Personal Details Card -->
+          <div class="card">
+            <h3>Personal Information</h3>
+            <ul class="info-list">
+              <li><span>Full Name:</span> <strong>Musa Garba</strong></li>
+              <li><span>Location:</span> Toro Village, Toro LGA, Bauchi State, Nigeria</li>
+              <li><span>Nationality:</span> Nigerian (Bauchi State)</li>
+              <li><span>Languages:</span> English (Fluent), Hausa, Yoruba, Arabic</li>
+              <li><span>Email:</span> <a href="mailto:MGarba@gmail.com">MGarba@gmail.com</a></li>
+              <li><span>Phone:</span> <a href="tel:+2348033445566">+234 803 344 5566</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical & Soft Skills -->
+    <section id="skills" class="section alt-bg">
+      <div class="container">
+        <h2 class="section-title">Technical &amp; Professional Skills</h2>
+        <div class="skills-grid">
+          <div class="card">
+            <h3>Networking &amp; Cybersecurity</h3>
+            <div class="pill-group">
+              <span class="pill">TCP/IP</span>
+              <span class="pill">Cisco Basics</span>
+              <span class="pill">Security Fundamentals</span>
+              <span class="pill">Linux Administration</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Cloud &amp; DevOps</h3>
+            <div class="pill-group">
+              <span class="pill">AWS Fundamentals</span>
+              <span class="pill">Azure Fundamentals</span>
+              <span class="pill">Git &amp; GitHub</span>
+              <span class="pill">Puppet (Target / Familiarity)</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Programming &amp; Web</h3>
+            <div class="pill-group">
+              <span class="pill">Python</span>
+              <span class="pill">Java</span>
+              <span class="pill">JavaScript</span>
+              <span class="pill">C / C++</span>
+              <span class="pill">SQL</span>
+              <span class="pill">HTML &amp; CSS</span>
+              <span class="pill">React</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Data &amp; Databases</h3>
+            <div class="pill-group">
+              <span class="pill">MySQL</span>
+              <span class="pill">PostgreSQL</span>
+              <span class="pill">Python Pandas</span>
+              <span class="pill">Microsoft Excel</span>
+              <span class="pill">Power BI</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card soft-skills-card">
+          <h3>Core Soft Skills</h3>
+          <div class="pill-group">
+            <span class="pill outline">Communication</span>
+            <span class="pill outline">Teamwork</span>
+            <span class="pill outline">Problem-Solving</span>
+            <span class="pill outline">Time Management</span>
+            <span class="pill outline">Adaptability</span>
+            <span class="pill outline">Attention to Detail</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications -->
+    <section id="certifications" class="section">
+      <div class="container">
+        <h2 class="section-title">Certifications Roadmap (In View / Target)</h2>
+        <p class="section-desc">
+          Actively preparing for industry-recognized credentials across Cloud, Cybersecurity, Networking, DevOps, and Project Management:
+        </p>
+        <div class="cert-grid">
+          <div class="card cert-card">
+            <span class="status-badge">Target</span>
+            <h4>CompTIA Security+</h4>
+            <p class="muted">Cybersecurity &amp; Threat Management</p>
+          </div>
+          <div class="card cert-card">
+            <span class="status-badge">Target</span>
+            <h4>AWS Certified Solutions Architect – Associate</h4>
+            <p class="muted">Amazon Web Services Cloud Architecture</p>
+          </div>
+          <div class="card cert-card">
+            <span class="status-badge">Target</span>
+            <h4>Microsoft Azure Fundamentals (AZ-900)</h4>
+            <p class="muted">Cloud Concepts &amp; Azure Services</p>
+          </div>
+          <div class="card cert-card">
+            <span class="status-badge">Target</span>
+            <h4>Cisco Certified Network Associate (CCNA)</h4>
+            <p class="muted">Enterprise Networking &amp; Routing</p>
+          </div>
+          <div class="card cert-card">
+            <span class="status-badge">Target</span>
+            <h4>Puppet Certified Professional</h4>
+            <p class="muted">DevOps &amp; Infrastructure Automation</p>
+          </div>
+          <div class="card cert-card">
+            <span class="status-badge">Target</span>
+            <h4>Certified Associate in Project Management (CAPM)</h4>
+            <p class="muted">Project Management Institute (PMI)</p>
+          </div>
+          <div class="card cert-card">
+            <span class="status-badge">Target</span>
+            <h4>CPN Professional Certificate</h4>
+            <p class="muted">Computer Professionals of Nigeria</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects & Experience (Editable Placeholders) -->
+    <section id="experience" class="section alt-bg">
+      <div class="container">
+        <h2 class="section-title">Projects &amp; Experience</h2>
+        <div class="grid-2">
+          <div class="card">
+            <h3>Featured Projects</h3>
+            <div class="timeline-item">
+              <span class="tag">[Year]</span>
+              <h4>[Project Title 1 — e.g., Network Vulnerability Scanner]</h4>
+              <p class="muted">[Add brief description of tools used, security/cloud problem solved, and measurable outcome.]</p>
+            </div>
+            <div class="timeline-item">
+              <span class="tag">[Year]</span>
+              <h4>[Project Title 2 — e.g., Data Analytics Dashboard]</h4>
+              <p class="muted">[Add brief description of tools used (Python/Power BI/React) and results achieved.]</p>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Work Experience &amp; Internships</h3>
+            <div class="timeline-item">
+              <span class="tag">2024</span>
+              <h4>NYSC Corps Member</h4>
+              <p class="muted">Completed Service — Ekiti Orientation Camp / [Place of Primary Assignment]</p>
+              <p class="small-text">[Add key IT support, administrative, or technical responsibilities here.]</p>
+            </div>
+            <div class="timeline-item">
+              <span class="tag">[Month Year – Month Year]</span>
+              <h4>[SIWES / IT Internship Role]</h4>
+              <p class="muted">[Organization Name], [Location]</p>
+              <p class="small-text">[Add key responsibilities and technical achievements here.]</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="grid-2">
+          <div class="card">
+            <h3>Direct Contact</h3>
+            <p>Interested in hiring or collaborating? Reach out directly via phone, email, or professional networks.</p>
+            <ul class="info-list">
+              <li><span>Email:</span> <a href="mailto:MGarba@gmail.com">MGarba@gmail.com</a></li>
+              <li><span>Phone:</span> <a href="tel:+2348033445566">+234 803 344 5566</a></li>
+              <li><span>LinkedIn:</span> <a href="https://linkedin.com/in/mgarba" target="_blank" rel="noopener noreferrer">linkedin.com/in/mgarba</a></li>
+              <li><span>GitHub:</span> <a href="https://github.com/mgarba" target="_blank" rel="noopener noreferrer">github.com/mgarba</a></li>
+              <li><span>Referees:</span> Available on request</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>Quick Message (Opens Your Email App)</h3>
+            <form id="contactForm" class="contact-form">
+              <label for="senderName">Your Name</label>
+              <input type="text" id="senderName" name="senderName" maxlength="80" required placeholder="e.g., Amina Yusuf" />
+
+              <label for="senderEmail">Your Email</label>
+              <input type="email" id="senderEmail" name="senderEmail" maxlength="100" required placeholder="e.g., amina@company.com" />
+
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" maxlength="1000" required placeholder="Hello Musa, we would like to discuss a role..."></textarea>
+
+              <button type="submit" class="btn btn-primary">Compose Email</button>
+              <p id="formFeedback" class="small-text muted" role="status"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Musa Garba. Built with security-first static architecture.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
